@@ -36,7 +36,7 @@ I am a PhD candidate in Biostatistics at the University of Toronto. Below is a b
 <ul class="positions-list">
   <li>
     <div class="position-name">Student Research Associate</div>
-    <div class="position-year">Jul 2022–Dec 2025</div>
+    <div class="position-year">Feb 2022–Dec 2025</div>
     <div class="position-institution">Dalla Lana School of Public Health, University of Toronto</div>
   </li>
   <li>

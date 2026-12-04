@@ -10,12 +10,6 @@ execute:
 
 # Co-Instructor
 
-## Foundations and Trends in Causal Inference
-
-**Biostatistics Summer School, Peking University** · Beijing, China · Jul 2026
-
-Co-taught with Linbo Wang. My session covers *Semiparametric Debiased Estimation*.
-
 ## Handling Missing Data in Health Science Research
 
 **Data Science Interdisciplinary Research Cluster, Dalla Lana School of Public Health** · Apr 2023 and Jun 2022
